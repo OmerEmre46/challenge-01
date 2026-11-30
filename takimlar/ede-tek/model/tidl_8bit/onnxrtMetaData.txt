@@ -1,0 +1,7 @@
+numGraphNodes=59
+0:subGraphName=subgraph_0
+0:numInputs=1
+0:numOutputs=3
+0:inputIdx=18
+0:inDataNames=goruntu
+0:outDataNames=/ogrenci_neg/ogrenci_neg.8/Conv_output_0,/ogretmen/ogretmen.8/Conv_output_0,/ae/ae.38/Conv_output_0
